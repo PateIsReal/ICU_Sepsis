@@ -1,0 +1,6 @@
+.venv/
+icu_project/data/raw/
+icu_project/data/processed/
+__pycache__/
+.ipynb_checkpoints/
+icu_project/ML_health/
