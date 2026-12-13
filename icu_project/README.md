@@ -1,14 +1,8 @@
-# Early sepsis prediction in the ICU (MLHC 2026/27, Project 3)
+# Early sepsis prediction in the ICU.
 
 Early prediction of sepsis from irregular, incomplete ICU time series, using the
 [PhysioNet/CinC Challenge 2019](https://physionet.org/content/challenge-2019/1.0.0/) data
 (Reyna et al., *Crit Care Med* 2020): 40,336 ICU stays from two hospitals (A: 20,336, B: 20,000), one row per hour.
-
-The notebooks are written as one story in 30 chapters. Each notebook starts with a *Where we are / This chapter's
-question / Short answer* cell, ends with a link to the next chapter, and is self-contained: all the code it needs is
-inside it (no `src/` package). The only script in the repository draws the poster.
-
-## The answer in one paragraph
 
 On 4,000 unseen Hospital B patients, with the target *sepsis onset within the next 1–6 hours* and a budget of at most
 20 % of non-sepsis stays alerted, a shallow Random Forest on ten carried-forward measurements plus "never measured yet"
